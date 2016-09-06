@@ -23,7 +23,7 @@ Geom Types have *references* in the State file. They look like:
     {
       'id': uuid,
       geomType: uuid+'.json',
-      'xform': int[16],
+      'xform': double[16],
       'bbox': double[6],
       'usage': usageStr
     }

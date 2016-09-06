@@ -39,7 +39,7 @@ usageStr are specific to geomType:
     
     {
       'id': uuid,
-      'faces':f ace[],
+      'faces': face[],
       'precision': int,
       'normalsIndex': int[],
       'pointsIndex': int[],

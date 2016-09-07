@@ -23,6 +23,7 @@ Geom Types have *references* in the State file. They look like:
     {
       'id': uuid,
       geomType: uuid+'.json',
+      <'version':uint,>
       'xform': double[16],
       'bbox': double[6],
       'usage': usageStr
@@ -35,6 +36,7 @@ usageStr are specific to geomType:
     'polyline' usageType = 'toolpath'
     'dynamicShell' usageType = 'inprocess'
 
+Note that dynamicShell is the only one to include a 'version' property.
 **shell** is at /v3/nc/geometry/:id/shell
     
     {

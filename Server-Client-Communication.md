@@ -7,4 +7,4 @@ Initial connect:
 On change (tool movement):
 
 1. Server sends {'nc:delta',...} object over websocket. [Code in state.js](https://github.com/steptools/NC.js/blob/NewDeltas/src/server/api/v3/state.js#L73)
-2. Client parses state [see Client ApplyDelta logic](Client-ApplyDelta-logic) [Code in cad_manager.js](https://github.com/steptools/NC.js/blob/master/src/client/models/cad_manager.js#L151)
+2. Client parses state [see Client ApplyDelta logic](Client-ApplyDelta-logic) / [Code in cad_manager.js](https://github.com/steptools/NC.js/blob/master/src/client/models/cad_manager.js#L151)

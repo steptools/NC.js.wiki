@@ -17,7 +17,8 @@ The Workplan root endpoint returns the tree of Executables.
       'asIs': workpieceref,
       'toBe': workpieceref,
       'delta': workpieceref,
-      'children': Executable[]
+      'children': Executable[],
+      'enabled':bool
     }
 
 Property | Unit | Description
@@ -34,6 +35,7 @@ asIs|[workpieceref](https://github.com/steptools/NC.js/wiki/Workpieceref)|A refe
 toBe|[workpieceref](https://github.com/steptools/NC.js/wiki/Workpieceref)|A reference to the To Be (Final) workpiece for this executable
 delta|[workpieceref](https://github.com/steptools/NC.js/wiki/Workpieceref)|A reference to the delta (Removed) workpiece for this executable
 children|Executable[]|An array of Executables beneath this one in the workplan.
+enabled|bool|Whether or not this Executable is Enabled. If false, all children should also be disabled.
 
 **type** will be one of `Nc Function` `workingstep` `selective` `workplan` `workplan-setup`  
 A leaf node of the Executable tree will be of type `Nc Function` or `workingstep`  

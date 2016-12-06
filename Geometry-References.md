@@ -12,11 +12,11 @@
     }
 Property|Unit|Description
 ---|---|---
-id|string|The ID of the referenced (geometry)[]
-shell|string|The location of the associated (shell geometry)[].
-polyline|string|The location of the associated (polyline geometry)[]
-dynamicShell|string|The location of the associated (dynamicShell geometry)[]
-version|uint|The version of the (dynamicShell geometry)[]. Only used with dynamicShells.
+id|string|The ID of the referenced geometry.
+shell|string|The location of the associated [shell geometry]().
+polyline|string|The location of the associated [polyline geometry]().
+dynamicShell|string|The location of the associated [dynamicShell geometry]().
+version|uint|The version of the dynamicShell geometry. Only used with dynamicShells.
 xform|double[16]|The 4x4 matrix that describes the transform of the associated geometry.
 bbox|double[6]|The bounding box of the associated geometry.
 usage|string|A string describing the usage of the part. See below.

@@ -29,10 +29,10 @@ baseTime|double|The expected amount of time to complete this operation (and its 
 timeUnits|string|The unit of baseTime. Usually Seconds?
 distance|double|The total length the tool moves in this operation (and its children, if any).
 distanceUnits|string|The name of the units the distance property is measured in.
-setupID|int|The ID of the setup this executable is in. (There is no endpoint for setups yet)
-asIs|workpieceref|A reference to the As Is (Initial) workpiece for this executable
-toBe|workpieceref|A reference to the To Be (Final) workpiece for this executable
-delta|workpieceref|A reference to the delta (Removed) workpiece for this executable
+setupID|int|The ID of the setup this executable is in. (There is no endpoint for setups yet. This should become a UUID by the time one is made.)
+asIs|[workpieceref](https://github.com/steptools/NC.js/wiki/Workpieceref)|A reference to the As Is (Initial) workpiece for this executable
+toBe|[workpieceref](https://github.com/steptools/NC.js/wiki/Workpieceref)|A reference to the To Be (Final) workpiece for this executable
+delta|[workpieceref](https://github.com/steptools/NC.js/wiki/Workpieceref)|A reference to the delta (Removed) workpiece for this executable
 children|Executable[]|An array of Executables beneath this one in the workplan.
 
 **type** will be one of `Nc Function` `workingstep` `selective` `workplan` `workplan-setup`  

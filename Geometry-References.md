@@ -2,11 +2,11 @@
 
     {
       'id': string,
-      <shell: string>,
-      <polyline: string>,
-      <dynamicShell: string>,
-      <'version':uint,>
-      'xform': double[16],
+      <'shell': string>,
+      <'polyline': string>,
+      <'dynamicShell': string>,
+      <'version': uint>,
+      xform': double[16],
       'bbox': double[6],
       'usage': string
     }
@@ -20,6 +20,9 @@ version|uint|The version of the dynamicShell geometry. Only used with dynamicShe
 xform|double[16]|The 4x4 matrix that describes the transform of the associated geometry.
 bbox|double[6]|The bounding box of the associated geometry.
 usage|string|A string describing the usage of the part. See below.
+
+`shell` `dynamicShell` and `polyline` are mutually exclusive properties.
+
 
 **usage** depends on **geomType**:  
 

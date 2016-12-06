@@ -1,4 +1,3 @@
-**Keystate Endpoint**  
 **Address:** http://<server>/v3/nc/state/key  
 **Definition:** [State.js](https://github.com/steptools/NC.js/blob/master/src/server/api/v3/state.js)  
 Returns the most up-to-date 'full scene' with all geometry currently shown.  

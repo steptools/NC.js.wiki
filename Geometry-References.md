@@ -13,7 +13,7 @@
 Property|Unit|Description
 ---|---|---
 id|string|The ID of the referenced geometry.
-shell|string|The location of the associated [shell geometry]().
+shell|string|The location of the associated [shell geometry](https://github.com/steptools/NC.js/wiki/Shell-Geometry-Endpoint).
 polyline|string|The location of the associated [polyline geometry]().
 dynamicShell|string|The location of the associated [dynamicShell geometry]().
 version|uint|The version of the dynamicShell geometry. Only used with dynamicShells.

@@ -8,7 +8,7 @@ The Shell Geometry endpoint provides a full shell for the given ID.
 
     {
       id: string,
-      faces: face[],
+      faces: faceref[],
       precision: int,
       normals: int[],
       points: int[]

@@ -7,11 +7,11 @@ The Shell Geometry endpoint provides a full shell for the given ID.
 **Shell**:
 
     {
-      id: string,
-      faces: faceref[],
-      precision: int,
-      normals: int[],
-      points: int[]
+      'id': string,
+      'faces': faceref[],
+      'precision': int,
+      'normals': int[],
+      'points': int[]
     }
 
 Property|Unit|Description

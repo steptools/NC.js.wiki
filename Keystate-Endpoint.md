@@ -15,4 +15,4 @@ Property|Unit|Description
 Project|string|The name of the project this keystate applies to.
 workingstep|string|The ID of the [Workingstep](https://github.com/steptools/NC.js/wiki/Workplan-endpoint) this keystate applies to.
 time_in_workingstep|N/A|Always 0. Unused property.
-geom|[geomRef](https://github.com/steptools/NC.js/wiki/Geometry-References)[]|An array of all the geometry in this scene.
+geom|[geomRef](https://github.com/steptools/NC.js/wiki/Geometry Reference)[]|An array of all the geometry in this scene.

@@ -6,7 +6,7 @@
       <'polyline': string>,
       <'dynamicShell': string>,
       <'version': uint>,
-      xform': double[16],
+      'xform': double[16],
       'bbox': double[6],
       'usage': string
     }

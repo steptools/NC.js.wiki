@@ -1,8 +1,8 @@
 **Workpiece Reference:**  
 
     {
-      id:string,
-      inherited:bool
+      'id':string,
+      'inherited':bool
     }
 
 Property|Unit|Description

@@ -16,3 +16,8 @@ The Shell Geometry endpoint provides a full shell for the given ID.
 
 Property|Unit|Description
 ---|---|---
+id|string|
+faces|face[]| Set of [faces]()
+precision|int|
+normals|int[]|
+points|int[]|

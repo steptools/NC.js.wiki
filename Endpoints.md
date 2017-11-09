@@ -1,7 +1,0 @@
-[Workplan](https://github.com/steptools/NC.js/wiki/Workplan-endpoint)  
-[Keystate](https://github.com/steptools/NC.js/wiki/Keystate-Endpoint)  
-//[Deltastate]()  
-[Shell Geometry](https://github.com/steptools/NC.js/wiki/Shell-Geometry-Endpoint)  
-//[Polyline Geometry]()  
-//[DynamicShell Geometry]()  
-//[Tool]()  
